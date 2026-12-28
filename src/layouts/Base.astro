@@ -7,7 +7,7 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <style>
+    <style is:global>
       /* Monaspace webfonts (GitHub Next, SIL OFL 1.1) self-hosted from /public/fonts.
          Neon carries body text; Xenon gives headings a touch of contrast.
          Self-hosting keeps the app fully offline-capable — no runtime CDN needed;
@@ -157,6 +157,7 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
         padding: 0.15rem 0.5rem;
         border-radius: 999px;
         background: color-mix(in srgb, var(--accent) 18%, transparent);
+        white-space: nowrap;
       }
       .bookmark .copy {
         background: transparent;
